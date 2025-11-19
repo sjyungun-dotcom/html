@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>MediCare - Profile</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Noto+Sans+KR:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root{--bg:#f4f3ff;--card:#fff;--accent:#6c63ff;--muted:#7a8192;--radius:18px}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);font-family:'Noto Sans KR', 'Poppins', sans-serif;display:flex;justify-content:center;padding:20px}
+    .wrap{width:100%;max-width:420px}
+    .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 10px 30px rgba(12,18,60,0.06)}
+    .profile{display:flex;gap:14px;align-items:center}
+    .avatar{width:76px;height:76px;border-radius:16px;background:linear-gradient(135deg,#ff9ec6,#ffd6e8);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px}
+    h2{margin:0}
+    .info{margin-top:12px;background:#fbfbff;padding:12px;border-radius:12px}
+    .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #f0f0ff}
+    .row:last-child{border-bottom:none}
+    .btn{margin-top:12px;padding:10px;border-radius:12px;border:none;background:linear-gradient(90deg,var(--accent),#8f7bff);color:#fff;font-weight:600;cursor:pointer;width:100%}
+    a.simple{display:inline-block;margin-top:10px;color:var(--muted);text-decoration:none;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div style="font-weight:600">내 정보</div>
+      <a href="index.html" style="text-decoration:none;color:#6c63ff">홈으로</a>
+    </div>
+
+    <div class="card">
+      <div class="profile">
+        <div class="avatar">MG</div>
+        <div>
+          <h2>홍길동</h2>
+          <div style="color:var(--muted);font-size:13px;margin-top:6px">가입일: 2025-11-19</div>
+        </div>
+      </div>
+
+      <div class="info">
+        <div class="row"><div>생년월일</div><div>1999-01-01</div></div>
+        <div class="row"><div>주소</div><div>등록된 주소 없음</div></div>
+        <div class="row"><div>알레르기</div><div>없음</div></div>
+      </div>
+
+      <button class="btn">내 복용 약 확인</button>
+      <a class="simple" href="login.html">로그아웃</a>
+    </div>
+  </div>
+</body>
+</html>

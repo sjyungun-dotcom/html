@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>MediCare - Login</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Noto+Sans+KR:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root{--bg:#f4f3ff;--card:#fff;--accent1:#6c63ff;--accent2:#8f7bff;--muted:#6f7586;--radius:18px;}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);font-family:'Noto Sans KR', 'Poppins', sans-serif;display:flex;justify-content:center;padding:20px;}
+    .wrap{width:100%;max-width:420px}
+    .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:0 10px 30px rgba(12,18,60,0.06)}
+    .title{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    h2{margin:0;font-size:20px}
+    .sub{color:var(--muted);font-size:13px;margin-top:6px}
+    form{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+    input{padding:12px;border-radius:12px;border:1px solid #eef0ff;outline:none;font-size:14px}
+    .primary{background:linear-gradient(180deg,var(--accent1),var(--accent2));border:none;color:#fff;padding:12px;border-radius:12px;font-weight:600;cursor:pointer}
+    .secondary{background:#f7f7fb;border:1px solid #eee;padding:10px;border-radius:10px;text-align:center;color:var(--muted);cursor:pointer}
+    .socials{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+    .social{display:flex;gap:10px;align-items:center;padding:10px;border-radius:12px;text-decoration:none;color:#fff;font-weight:600}
+    .sv{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+    .nav-links{display:flex;justify-content:space-between;margin-top:12px;font-size:13px;color:var(--muted)}
+    .muted{color:var(--muted);font-size:13px;text-align:center;margin-top:10px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="title">
+        <div class="logo">M</div>
+        <div>
+          <h2>MediCare</h2>
+          <div class="sub">계정으로 더 많은 기능을 사용하세요</div>
+        </div>
+      </div>
+
+      <!-- simple login form (visual only) -->
+      <form onsubmit="event.preventDefault(); alert('로그인 동작은 백엔드 필요');">
+        <input type="text" placeholder="아이디 (이메일 또는 휴대폰)" required>
+        <input type="password" placeholder="비밀번호" required>
+        <button class="primary" type="submit">로그인</button>
+      </form>
+
+      <div style="height:10px"></div>
+      <div style="display:flex;gap:10px">
+        <a class="secondary" href="#" style="flex:1;text-decoration:none;" onclick="location.href='index.html'">비회원으로 계속하기</a>
+        <a class="secondary" href="#" style="flex:1;text-decoration:none;" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'})">회원가입</a>
+      </div>
+
+      <div class="muted">또는 소셜 계정으로 간편 가입/로그인</div>
+
+      <!-- social signup block -->
+      <div id="signup" class="socials" style="margin-top:12px">
+        <!-- NAVER -->
+        <a class="social" href="https://nid.naver.com/user2/login" style="background:#1ec800;">
+          <div class="sv" style="background:rgba(0,0,0,0.06);color:#fff"><i class="fa fa-check" style="color:#fff"></i></div>
+          <div style="flex:1">네이버로 계속하기</div>
+          <i class="fa fa-arrow-right" style="opacity:0.7"></i>
+        </a>
+        <!-- GOOGLE -->
+        <a class="social" href="https://accounts.google.com/signin" style="background:#4285F4;">
+          <div class="sv" style="background:rgba(255,255,255,0.13)"><i class="fa fa-google" style="color:#fff"></i></div>
+          <div style="flex:1">구글로 계속하기</div>
+          <i class="fa fa-arrow-right" style="opacity:0.7"></i>
+        </a>
+        <!-- KAKAO -->
+        <a class="social" href="https://accounts.kakao.com/login/email" style="background:#F7E600;color:#3b1f00;">
+          <div class="sv" style="background:rgba(0,0,0,0.04)"><i class="fa fa-comment" style="color:#3b1f00"></i></div>
+          <div style="flex:1">카카오로 계속하기</div>
+          <i class="fa fa-arrow-right" style="opacity:0.7"></i>
+        </a>
+      </div>
+
+      <div class="nav-links">
+        <a href="index.html" style="text-decoration:none;color:var(--muted)">홈으로</a>
+        <a href="profile.html" style="text-decoration:none;color:var(--muted)">도움말</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
